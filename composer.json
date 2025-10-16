@@ -17,10 +17,10 @@
         }
     ],
     "require": {
-        "dnadesign/silverstripe-elemental": "^5",
+        "dnadesign/silverstripe-elemental": "^6",
         "silvershop/silverstripe-hasonefield": "^4",
-        "silverstripe/linkfield": "^4.0",
-        "unclecheese/display-logic": "^3"
+        "silverstripe/linkfield": "^5",
+        "unclecheese/display-logic": "^4"
     },
     "require-dev": {
         "silverstripe/recipe-testing": "^3",
