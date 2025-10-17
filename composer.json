@@ -18,7 +18,7 @@
     ],
     "require": {
         "dnadesign/silverstripe-elemental": "^6",
-        "silvershop/silverstripe-hasonefield": "^4",
+        "silvershop/silverstripe-hasonefield": "dev-main",
         "silverstripe/linkfield": "^5",
         "unclecheese/display-logic": "^4"
     },
